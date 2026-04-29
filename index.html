@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funding for Small Business</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Funding for Small Business</h1>
+        <button id="categoryBtn" class="category-btn">Category</button>
+
+        <div id="categoryMenu" class="category-menu">
+            <ul>
+                <li onclick="chooseCategory('Beauty Business')">Beauty Business</li>
+                <li onclick="chooseCategory('Construction Business')">Construction Business</li>
+                <li onclick="chooseCategory('IT Business')">IT Business</li>
+            </ul>
+        </div>
+
+        <div id="categoryScreen" class="category-screen" style="display: none;">
+            <img src="https://i.ibb.co/jPC5Smn0/Gold-Bank-Card-PNG-Clipart.png" alt="Gold Bank Card PNG Clipart" id="cardImage">
+            <div class="slider-container">
+                <input type="range" id="amountSlider" min="1000" max="10000" step="1000" value="1000">
+                <p id="amountText">1000</p>
+            </div>
+            <button id="confirmBtn" class="confirm-btn">Confirm</button>
+        </div>
+
+        <div id="result" class="result" style="display: none;">
+            <div id="confetti" class="confetti"></div>
+            <p class="successMessage">Success!</p>
+            <span class="checkmark">&#10004;</span>
+        </div>
+
+        <img src="https://i.ibb.co/nsz419xV/photo-2026-04-29-18-37-42.jpg" alt="photo 2026 04 29 18 37 42" class="image-3d">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
